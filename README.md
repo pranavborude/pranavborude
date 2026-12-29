@@ -71,6 +71,11 @@ I automate the full SDLC, from infrastructure as code and CI/CD to GitOps, secur
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
+### 📌 Featured projects
+| Project | What it does |
+|---|---|
+| [aws-cdk-infra](https://github.com/pranavborude/aws-cdk-infra) | Config-driven AWS CDK (Python) stacks for multi-account environments: API Gateway, Aurora, EC2, MSK, OpenSearch, S3, Secrets Manager, IAM Identity Center and CI/CD pipelines |
+
 ### 📊 GitHub stats
 <p>
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=pranavborude&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
