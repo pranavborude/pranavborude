@@ -76,7 +76,7 @@ I automate the full SDLC, from infrastructure as code and CI/CD to GitOps, secur
 |---|---|
 | [terraform-infra-modules](https://github.com/pranavborude/terraform-infra-modules) | Production-ready Terraform modules for AWS (S3 with encryption, versioning, lifecycle), with examples |
 | [aws-resource-templates](https://github.com/pranavborude/aws-resource-templates) | Backstage template to self-serve S3, EC2 and ECR via Terraform and GitHub Actions |
-| [iam_sso_cdk](https://github.com/pranavborude/iam_sso_cdk) | AWS IAM Identity Center groups, users and permission sets as code with AWS CDK (Python) |
+| [aws-cdk-infra](https://github.com/pranavborude/aws-cdk-infra) | Config-driven AWS CDK (Python) stacks for multi-account environments: API Gateway, Aurora, EC2, MSK, OpenSearch, S3, Secrets Manager, IAM Identity Center and CI/CD pipelines |
 | [go-web-app](https://github.com/pranavborude/go-web-app) | Go web app with Dockerfile, Helm chart and GitHub Actions CI |
 | [go-web-app-gitops](https://github.com/pranavborude/go-web-app-gitops) | Helm charts for the Go app with dev/UAT values and Argo CD sync hooks |
 | [flux](https://github.com/pranavborude/flux) | Flux v2 GitOps bootstrap for a test cluster |
