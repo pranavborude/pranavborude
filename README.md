@@ -75,6 +75,8 @@ I automate the full SDLC, from infrastructure as code and CI/CD to GitOps, secur
 | Project | What it does |
 |---|---|
 | [aws-cdk-infra](https://github.com/pranavborude/aws-cdk-infra) | Config-driven AWS CDK (Python) stacks for multi-account environments: API Gateway, Aurora, EC2, MSK, OpenSearch, S3, Secrets Manager, IAM Identity Center and CI/CD pipelines |
+| [devops-portfolio-site](https://github.com/pranavborude/devops-portfolio-site) | Personal DevOps portfolio site (Vue 3, TypeScript, Express, SQLite) with blog, résumé, terminal and infrastructure pages, Docker image and GitHub Actions CI |
+| [horizon-new-tab](https://github.com/pranavborude/horizon-new-tab) | Chrome new-tab extension with Work and Chill modes: tasks, notes, focus timer, weather and a live-sky background, no tracking |
 
 ### 📊 GitHub stats
 <p>
